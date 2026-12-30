@@ -1,16 +1,31 @@
-## Hi there 👋
+# Good evening, I'm DenverCobra 🎮
 
-<!--
-**DenverCobra/DenverCobra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer · Always learning something new
 
-Here are some ideas to get you started:
+I'm a database engineer. Keep it simple.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Beyond code
+
+- Loves electronics and camping
+- Usually outside when the weather cooperates
+
+## Right now
+
+- 📚 Learning Dart and R
+- 🔨 Building a notes app
+
+## Languages
+
+- Conversational Latvian
+
+## Things I build with
+
+- PHP, Java, HTML & CSS, TypeScript & Node.js, Rust & WebAssembly, Java & Kotlin
+
+## A few things about me
+
+- 💬 Ask me about web performance
+- 🔭 Currently building a tool that scratches my own itch
+- 🌱 Learning Catalan and Danish
+
+_Feel free to reach out if something here resonates._
